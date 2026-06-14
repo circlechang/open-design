@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "package-design-system-mqdmq55r",
+  "title": "PackAge+ 配客嘉 — Design System",
+  "version": "0.1.0",
+  "description": "> No.1 環保科技社會企業 · 循環服務領導品牌 > Taiwan's first and leading circular packaging service",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

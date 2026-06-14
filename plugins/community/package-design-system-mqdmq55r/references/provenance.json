@@ -1,0 +1,19 @@
+{
+  "candidateId": "fa4afbe3-d318-4d51-99b6-30dcb8526cd6",
+  "projectId": "e6fc762e-96d6-4175-8069-92f4a239914a",
+  "runId": "9b3c3c03-34b7-4997-98ac-f64ba47166b8",
+  "conversationId": "97e689e7-87a5-4fb5-83b7-0d027d80baf9",
+  "provenance": {
+    "summary": "Detected from README.md after a successful run.",
+    "detectedAt": 1781430282143
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 14688,
+      "copied": true
+    }
+  ]
+}
